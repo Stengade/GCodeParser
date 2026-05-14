@@ -1,0 +1,3 @@
+module GCodeParser {
+	exports gcode;
+}
